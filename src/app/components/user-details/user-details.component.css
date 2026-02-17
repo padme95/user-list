@@ -1,0 +1,26 @@
+.page {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.error {
+  border-color: #f1b2b2;
+}
+
+h2 {
+  margin-top: 0;
+}

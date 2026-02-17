@@ -1,0 +1,170 @@
+.page {
+  max-width: 980px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 0;
+  opacity: 0.75;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 18px;
+}
+
+.input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  outline: none;
+}
+
+.hint {
+  opacity: 0.7;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+  height: 40px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  border-color: #e2e2e2;
+}
+
+.state {
+  padding: 14px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+}
+
+.state-error {
+  border-color: #f1b2b2;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #ededed;
+  border-radius: 16px;
+  align-items: center;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  opacity: 0.85;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.link {
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+.pill {
+  display: inline-flex;
+  padding: 4px 10px;
+  border: 1px solid #e7e7e7;
+  border-radius: 999px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.footer {
+  margin-top: 18px;
+  opacity: 0.6;
+  font-size: 12px;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hint {
+    text-align: right;
+  }
+}

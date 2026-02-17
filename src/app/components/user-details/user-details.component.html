@@ -1,0 +1,15 @@
+<div class="page">
+  <a class="back" routerLink="/users">← Back to users</a>
+
+  <div *ngIf="loading" class="card">Loading...</div>
+  <div *ngIf="error" class="card error">{{ error }}</div>
+
+  <div *ngIf="!loading && !error && user" class="card">
+    <h2>{{ user.name }}</h2>
+    <p><strong>Email:</strong> <a href="mailto:{{ user.email }}">{{ user.email }}</a></p>
+    <p><strong>Phone:</strong> {{ user.phone }}</p>
+    <p><strong>Website:</strong> {{ user.website }}</p>
+    <p><strong>Company:</strong> {{ user.company?.name }}</p>
+    <p><strong>City:</strong> {{ user.address?.city }}</p>
+  </div>
+</div>
